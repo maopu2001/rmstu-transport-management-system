@@ -51,7 +51,7 @@
     "leaflet": "latest",
     "lucide-react": "^0.454.0",
     "mongoose": "latest",
-    "next": "15.2.4",
+    "next": "15.2.8",
     "next-auth": "latest",
     "next-themes": "^0.4.6",
     "nodemailer": "latest",
